@@ -1,0 +1,6 @@
+{
+  "name": "BHYT Hộ Gia Đình - Đại lý Hồ Thị Thắm",
+  "description": "Cổng thông tin và tính phí gia hạn bảo hiểm y tế hộ gia đình - Đại lý Bưu điện VHX Tự Lập, Hà Nội",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
